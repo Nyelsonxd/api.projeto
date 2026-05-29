@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Nyelson Lima",
+    "matricula": "2564895",
+    "curso": "python",
+    "turno": "Noite"
+  },
+  {
+    "nome": "cassiano",
+    "matricula": "6456464",
+    "curso": "progamação",
+    "turno": "Tarde"
+  },
+  {
+    "nome": "siã",
+    "matricula": "225448",
+    "curso": "frentista",
+    "turno": "Noite"
+  }
+]
